@@ -305,6 +305,13 @@ nav ul a:hover,nav ul a:focus-visible{opacity:1;text-decoration:underline;text-d
 .ms img{width:140px;height:140px;border-radius:10px}
 .ms p{color:#4a5d55;margin-top:6px;font-size:15px}
 @media(max-width:420px){.ms{grid-template-columns:96px minmax(0,1fr)}.ms img{width:96px;height:96px}}
+.plogos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+.pl{margin:0;border:1px solid var(--line);border-radius:12px;padding:14px 10px 10px;background:#fff;text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px}
+.pl img{height:64px;width:100%;object-fit:contain;filter:grayscale(1);opacity:.7;transition:filter .25s,opacity .25s}
+.pl:hover img,.pl:focus-within img{filter:none;opacity:1}
+@media(hover:none){.pl img{filter:none;opacity:1}}
+.pl figcaption{font-size:13px;line-height:1.3}.pl figcaption b{display:block;font-size:14px}.pl figcaption span{color:#5b6b63}
+@media(max-width:560px){.plogos{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .partners{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
 .partners span{border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-weight:600;font-size:15px}
 @media(max-width:760px){.ext .grid{grid-template-columns:minmax(0,1fr)}}
@@ -326,8 +333,8 @@ nav ul a:hover,nav ul a:focus-visible{opacity:1;text-decoration:underline;text-d
       <img src="img/mapeando-saberes.jpg" alt="Logotipo do projeto Mapeando Saberes" width="320" height="320">
       <div><h3>Mapeando Saberes</h3><p>Projeto de extensão coordenado pelo grupo no IFPA Campus Bragança, com minicursos, oficinas e palestras de geotecnologias. Teve duas edições, ambas aprovadas em 1º lugar: Edital 03/2025 COEXT/Bragança e Edital PROEXTENSÃO 03/2026. Uma nova edição está em preparação.</p></div>
     </div>
-    <h3 style="margin-top:28px">Instituições e redes parceiras</h3>
-    <div class="partners"><span>UFRA</span> <span>Museu Paraense Emílio Goeldi</span> <span>INCT Nexus</span> <span>Rede Amazônia Sustentável (RAS)</span> <span>Laboratório de Ambientes Florestais (LEAF/MPEG)</span> <span title="Centro Avançado em Pesquisas Socioecológicas para a Recuperação Ambiental da Amazônia">Centro Avançado CAPOEIRA (Embrapa)</span></div>
+    <h3 style="margin-top:28px">Laboratórios e redes parceiras</h3>
+    <div class="plogos"><figure class="pl" title="Silverio Lab, Universidade Federal de Mato Grosso"><img src="img/parceiros/silverio-lab.png" alt="Logotipo Silverio Lab" loading="lazy"><figcaption><b>Silverio Lab</b><span>UFMT</span></figcaption></figure><figure class="pl" title="Laboratório de Ecologia de Ambientes Florestais, Museu Paraense Emílio Goeldi"><img src="img/parceiros/leaf.png" alt="Logotipo LEAF" loading="lazy"><figcaption><b>LEAF</b><span>Museu Paraense Emílio Goeldi</span></figcaption></figure><figure class="pl" title="Centro Avançado em Pesquisas Socioecológicas para a Recuperação Ambiental da Amazônia, Embrapa"><img src="img/parceiros/capoeira.png" alt="Logotipo CAPOEIRA" loading="lazy"><figcaption><b>CAPOEIRA</b><span>Embrapa</span></figcaption></figure><figure class="pl" title="Programa de Pós-Graduação em Agronomia, Universidade Federal Rural da Amazônia"><img src="img/parceiros/pgagro.png" alt="Logotipo PGAGRO" loading="lazy"><figcaption><b>PGAGRO</b><span>UFRA</span></figcaption></figure><figure class="pl" title="INCT Nexus: Perturbações antrópicas, novas trajetórias florestais e sustentabilidade na Amazônia"><img src="img/parceiros/inct-nexus.png" alt="Logotipo INCT Nexus" loading="lazy"><figcaption><b>INCT Nexus</b></figcaption></figure><figure class="pl" title="Rede Amazônia Sustentável"><img src="img/parceiros/ras.png" alt="Logotipo RAS" loading="lazy"><figcaption><b>RAS</b><span>Rede Amazônia Sustentável</span></figcaption></figure></div>
   </div>
 </div></section>
 
