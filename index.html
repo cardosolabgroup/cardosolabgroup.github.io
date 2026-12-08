@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cardoso Lab Group</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: site institucional de grupo de pesquisa, sóbrio e vivo
+   IDEA a paisagem amazônica vista em várias escalas, como uma prancha de sensoriamento
+   PICTURE dossel em corte com satélite, drone e parcela de campo, cada um com sua faixa de imageamento
+   COLOUR verde floresta dominante, marrom de rio como apoio, amarelo de sol como acento
+   TYPE Manrope 800 + Manrope
+   LAYOUT título no alto, cena larga embaixo; no celular empilha título, cena, links */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1512);--ink:light-dark(#10201a,#e6efe9);--soft:light-dark(#4a5d55,#a9bab1);--forest:#0f3d2e;--forest2:light-dark(#e8f1ec,#14241d);--river:#b5763a;--sun:#f2c230;--line:light-dark(#d5e0da,#26372f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px);font-weight:800}
+h3{font-size:19px;font-weight:800}
+p{margin:0}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.lead{color:var(--soft);max-width:62ch;margin-top:12px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.chips,.partners,.perfis,.pbtns{gap:0!important;margin-left:-4px;margin-right:-4px}
+.chips>*,.partners>*,.perfis>*,.pbtns>*{margin:4px!important}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--forest);color:#eef5f0;padding-inline:max(5vw,16px)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;min-height:60px;padding-block:8px}
+.brand{font-weight:800;font-size:18px;text-decoration:none;display:flex;align-items:center;gap:10px;margin-right:auto}
+.brand img{width:36px;height:36px;flex:none;border-radius:50%;background:#fff}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:2px 18px}
+nav ul a{text-decoration:none;font-size:15px;opacity:.88;display:inline-block;padding:6px 0}
+nav ul a:hover,nav ul a:focus-visible{opacity:1;text-decoration:underline;text-decoration-color:var(--sun);text-underline-offset:5px}
+</style>
+<nav aria-label="Principal"><div class="wrap">
+  <a class="brand" href="#inicio"><img src="img/emblema.png" alt="" width="36" height="36">Cardoso Lab</a>
+  <ul>
+    <li><a href="#sobre">Sobre</a></li>
+    <li><a href="#pesquisa">Pesquisa</a></li>
+    <li><a href="#projetos">Projetos</a></li>
+    <li><a href="#publicacoes">Publicações</a></li>
+    <li><a href="#equipe">Equipe</a></li>
+    <li><a href="#extensao">Extensão</a></li>
+    <li><a href="#contato">Contato</a></li>
+  </ul>
+</div></nav>
+
+<style>
+.hero{background:var(--forest);color:#eef5f0;padding-bottom:0}
+.hero .top{display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.tag{font-size:clamp(19px,2.2vw,24px)!important;font-weight:600;color:#eef5f0!important;max-width:none!important;line-height:1.3;margin-top:6px!important}
+.hero .chips{justify-content:center;margin-top:6px}
+.hero h1{font-size:clamp(38px,5.6vw,68px);font-weight:800}
+.logo{width:clamp(160px,18vw,220px);height:auto;border-radius:50%;background:#fff;padding:8px;box-shadow:0 0 0 6px #1c5a44}
+.hero p{color:#c9dbd1;font-size:17px;max-width:56ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chips span{border:1px solid #3f6f5b;border-radius:99px;padding:5px 12px;font-size:14px;color:#dfece4}
+.fig{position:relative;height:clamp(260px,34vw,420px);margin-top:clamp(24px,3vw,40px)}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.fig text{font:600 14px Manrope,system-ui,sans-serif;fill:#f4f8f5;paint-order:stroke;stroke:#0f3d2e;stroke-width:4px}
+</style>
+<header class="band hero" id="inicio">
+  <div class="wrap">
+    <div class="top">
+      <img class="logo" src="img/logo.png" alt="" width="480" height="480">
+      <h1 class="sr">Cardoso Lab Group</h1>
+      <p class="tag">Análise multiescala da paisagem amazônica</p>
+      <p>Grupo de pesquisa do IFPA Campus Bragança, no Pará, dedicado a geotecnologias aplicadas a florestas e agroecossistemas, do satélite à parcela de campo.</p>
+      <div class="chips"><span>Sensoriamento remoto</span> <span>Drones (VANT)</span> <span>Aprendizado de máquina</span> <span>Geoestatística</span> <span>Fitossanidade</span> <span>Carbono florestal</span></div>
+    </div>
+    <div class="fig" role="img" aria-label="Ilustração do dossel amazônico observado por satélite, drone e parcela de campo"><svg id="scene"></svg></div>
+  </div>
+</header>
+
+<style>
+.sobre .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 56px;align-items:start}
+.sobre p+p{margin-top:14px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:4px}
+.facts div{background:var(--forest2);border-radius:12px;padding:16px 18px}
+.facts b{display:block;font-size:30px;font-weight:800;line-height:1.1;color:light-dark(var(--forest),#8fd3ae)}
+.facts small{font-size:14px;color:var(--soft)}
+@media(max-width:760px){.sobre .grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band sobre" id="sobre"><div class="wrap grid">
+  <div>
+    <h2>Ler a paisagem amazônica em várias escalas</h2>
+    <p class="lead">Combinamos imagens de satélite, levantamentos com drones e medições em parcelas de campo para entender como florestas e agroecossistemas amazônicos funcionam, respondem a distúrbios e se organizam na paisagem.</p>
+  </div>
+  <div>
+    <p>O Cardoso Lab nasceu no IFPA Campus Bragança, na Região de Integração Rio Caeté, nordeste do Pará. Reunimos estudantes de graduação, pós-graduação e colaboradores em torno de perguntas aplicadas: como drones e índices de vegetação acompanham o desenvolvimento das culturas agrícolas, que padrões espaciais pragas e doenças deixam no campo e quanto carbono as florestas recuperam depois de um distúrbio.</p>
+    <p>Levamos o que aprendemos para a sala de aula e para a comunidade, por meio de cursos e projetos de extensão.</p>
+    <div class="facts" style="margin-top:22px">
+      <div><b>28</b><small>artigos em periódicos</small></div>
+      <div><b id="nidx">17</b><small>artigos indexados na Web of Science e/ou Scopus desde <span id="desde2">2021</span></small></div>
+      <div><b>14</b><small>orientações concluídas (11 TCCs e 3 especializações)</small></div>
+      <div><b id="anos">9</b><small>anos de docência no IFPA, desde 2017</small></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.pesq{background:var(--forest2)}
+.lines{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}
+.line{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:22px;display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;align-items:start}
+.line svg{width:64px;height:64px}
+.line p{color:var(--soft);margin-top:8px;font-size:15.5px}
+.cnt{margin-top:12px;min-height:40px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:var(--forest2);color:var(--ink);font:600 15px Manrope,system-ui,sans-serif;cursor:pointer}
+.cnt:hover,.cnt:focus-visible{background:var(--forest);color:#fff;outline:2px solid var(--sun);outline-offset:2px}
+.axis{border-style:dashed}
+@media(max-width:760px){.lines{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band pesq" id="pesquisa"><div class="wrap">
+  <h2>Linhas de pesquisa</h2>
+  <p class="lead">Três frentes com produção publicada e um eixo que as une. Clique no número de artigos para ver as publicações de cada linha.</p>
+  <div class="lines">
+    <article class="line">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0f3d2e"/><path d="M20 26h24l-6 6h-12z" fill="#e6efe9"/><rect x="12" y="22" width="12" height="3" rx="1.5" fill="#f2c230"/><rect x="40" y="22" width="12" height="3" rx="1.5" fill="#f2c230"/><path d="M26 32l-10 22h32l-10-22z" fill="#f2c230" opacity=".35"/></svg>
+      <div><h3>Sensoriamento remoto em agroecossistemas</h3><p>Drones e imagens multiespectrais para monitorar culturas agrícolas na Amazônia, com índices de vegetação, textura de imagens e aprendizado de máquina.</p><button class="cnt" data-f="sr" type="button"></button></div>
+    </article>
+    <article class="line">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0f3d2e"/><g fill="#6fbf8a"><circle cx="18" cy="20" r="3"/><circle cx="30" cy="16" r="5"/><circle cx="46" cy="22" r="4"/><circle cx="22" cy="38" r="6"/><circle cx="40" cy="40" r="3"/><circle cx="48" cy="48" r="5"/></g><path d="M12 52c10-14 22-26 42-34" stroke="#f2c230" stroke-width="2.5" fill="none"/></svg>
+      <div><h3>Geoestatística e fitossanidade</h3><p>Distribuição espacial de pragas, doenças e plantas daninhas em agroecossistemas, para orientar a amostragem e a definição de zonas de manejo.</p><button class="cnt" data-f="fito" type="button"></button></div>
+    </article>
+    <article class="line">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0f3d2e"/><path d="M32 12c-9 0-14 7-14 14 0 6 4 10 8 11v15h12V37c4-1 8-5 8-11 0-7-5-14-14-14z" fill="#3f8f63"/><path d="M32 12c5 0 10 4 12 10-6-3-14-2-20 3 0-7 3-13 8-13z" fill="#6fbf8a"/><rect x="28" y="40" width="8" height="12" fill="#b5763a"/></svg>
+      <div><h3>Carbono e dinâmica florestal</h3><p>Estoques e fluxos de carbono, produtividade primária líquida, recuperação de florestas secundárias e efeitos do fogo, em parceria com o INCT Nexus e outras redes de pesquisa.</p><button class="cnt" data-f="flo" type="button"></button></div>
+    </article>
+    <article class="line axis">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0f3d2e"/><path d="M8 44c10-6 16 2 26-4s14-10 22-6v22H8z" fill="#3f8f63"/><path d="M8 50c12-3 20 4 30 0s12-4 18-2" stroke="#b5763a" stroke-width="4" fill="none"/><rect x="14" y="10" width="36" height="22" rx="2" fill="none" stroke="#f2c230" stroke-width="2.5"/><rect x="24" y="16" width="16" height="10" fill="none" stroke="#e6efe9" stroke-width="2"/></svg>
+      <div><h3>Análise multiescala da paisagem</h3><p>O eixo que integra as três frentes: combinar satélite, drone e campo para entender a paisagem do nordeste paraense. É a direção em que o grupo está crescendo.</p></div>
+    </article>
+  </div>
+</div></section>
+
+<style>
+.proj .pc+.pc{margin-top:18px}
+.proj .pc{margin-top:26px;border:1px solid var(--line);border-radius:14px;padding:clamp(18px,2.6vw,28px);display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px 40px}
+.proj .tag{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px;background:var(--forest2);color:light-dark(var(--forest),#8fd3ae);margin-bottom:10px}
+.proj .pc p{color:var(--soft);margin-top:10px}
+.proj dl{margin:0;display:grid;gap:12px;font-size:15px}
+.proj dt{color:var(--soft);font-size:14px}
+.proj dd{margin:2px 0 0;font-weight:600}
+@media(max-width:760px){.proj .pc{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band proj" id="projetos"><div class="wrap">
+  <h2>Projetos em andamento</h2>
+  <article class="pc">
+    <div>
+      <span class="tag">Carbono e dinâmica florestal</span>
+      <h3>Produtividade primária líquida acima do solo em floresta conservada e queimada: indicador funcional de recuperação pós-fogo</h3>
+      <p>Em um fragmento de cerca de 27 hectares de floresta primária no IFPA Campus Bragança, comparamos uma área conservada e uma área queimada em 2022. Estimamos a produtividade primária líquida acima do solo a partir da biomassa arbórea, da serrapilheira, dos galhos finos e da herbivoria, para medir a recuperação da floresta após o fogo no Nordeste Paraense, onde esse tipo de estudo ainda não existe.</p>
+      <p>O projeto também forma um bolsista de iniciação científica e leva ações de sensibilização a escolas públicas.</p>
+    </div>
+    <dl>
+      <div><dt>Financiamento</dt><dd>Edital nº 11/2026 PIBICTI/PROPPG/IFPA/CNPq, modalidade PIBIC Graduação</dd></div>
+      <div><dt>Período</dt><dd>2026 até o momento</dd></div>
+      <div><dt>Equipe</dt><dd>Luiz Antonio Soares Cardoso (coordenador) e Jeronimo Gaspar Netto (bolsista)</dd></div>
+    </dl>
+  </article>
+  <article class="pc">
+    <div>
+      <span class="tag">Carbono e dinâmica florestal</span>
+      <h3>Estimativa da produtividade primária líquida em fragmento florestal na Microrregião Bragantina, estado do Pará, Brasil</h3>
+      <p>Complementa o projeto anterior no mesmo fragmento florestal, com uma equipe ampliada e uma frente de extensão: ao menos três oficinas em escolas públicas de Bragança, em parceria com a Secretaria Municipal de Educação, e a produção de infográficos e vídeos curtos sobre conservação florestal.</p>
+      <p>Na pesquisa, usamos o incremento em biomassa e a produção de serrapilheira como indicadores da recuperação pós-fogo, com resultados que podem apoiar políticas como o PLANAVEG.</p>
+    </div>
+    <dl>
+      <div><dt>Financiamento</dt><dd>Edital nº 15/2026 PROPPG-IFPA/FAPESPA, bolsa de Iniciação Científica Graduação</dd></div>
+      <div><dt>Período</dt><dd>2026 até o momento</dd></div>
+      <div><dt>Equipe</dt><dd>Luiz Antonio Soares Cardoso (coordenador), João Victor Araújo Rosa (bolsista), Helane Suzia Silva dos Santos, Laina Costa de Carvalho, Ana Clara de Sousa Pinheiro, Gabriely dos Santos Reis, Victor Luis de Lima Silva e Zaqueu do Nascimento Torres</dd></div>
+    </dl>
+  </article>
+</div></section>
+
+<style>
+.ptab{width:100%;border-collapse:collapse;margin-top:26px;font-size:15px}
+.ptab th{text-align:left;font-weight:600;color:var(--soft);font-size:14px;padding:10px 12px;border-bottom:2px solid var(--line)}
+.ptab td{padding:14px 12px;border-bottom:1px solid var(--line);vertical-align:middle}
+.ptab .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ptab th.n{text-align:right}
+.cover{width:84px;height:111px;border-radius:4px;background:var(--forest);color:var(--sun);display:grid;place-items:center;font-weight:800;font-size:15px;box-shadow:0 1px 0 var(--line)}
+.cover img{width:84px;height:111px;object-fit:cover;border-radius:4px}
+.ttl a{font-weight:600;text-decoration-color:var(--sun);text-underline-offset:3px}
+.ttl a:hover,.ttl a:focus-visible{color:light-dark(var(--forest),#8fd3ae)}
+.ttl small{display:block;color:var(--soft);font-size:14px;margin-top:3px}
+.ttl small+small{margin-top:0}
+.q{display:inline-block;padding:2px 9px;border-radius:99px;font-weight:800;font-size:13px;background:var(--forest2);color:light-dark(var(--forest),#8fd3ae)}
+.q.A1{background:var(--forest);color:var(--sun)}
+.pbtns{display:flex;flex-wrap:wrap;gap:10px}
+.pbtns .btn{margin-top:0}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.alt:hover,.btn.alt:focus-visible{background:var(--forest2)}
+.perfis{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.perfis a{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border:1px solid var(--line);border-radius:99px;font-size:14px;font-weight:600;text-decoration:none}
+.perfis a:hover,.perfis a:focus-visible{background:var(--forest2);outline:2px solid var(--sun);outline-offset:1px}
+.fonte{font-size:14px;color:var(--soft);margin-top:14px;max-width:none}
+.fbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-top:22px;font-weight:600}
+.fbar .cnt{margin-top:0}
+.fbar[hidden]{display:none}
+.pubs .head{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:end;justify-content:space-between}
+@media(max-width:700px){.ptab thead{display:none}.ptab tr{display:grid;grid-template-columns:84px minmax(0,1fr);gap:4px 14px;padding:14px 0;border-bottom:1px solid var(--line)}.ptab td{border:0;padding:0}.ptab td:first-child{grid-row:span 4}.ptab td.n{text-align:left;font-size:14px}.ptab td.n::before{content:attr(data-l) ": ";color:var(--soft)}}
+</style>
+<section class="band pubs" id="publicacoes"><div class="wrap">
+  <div class="head">
+    <div>
+      <h2>Publicações em destaque</h2>
+      <p class="lead">Artigos publicados desde <span id="desde">2021</span> em periódicos indexados na Web of Science e/ou Scopus. Clique no título para abrir a publicação; a produção completa está no Currículo Lattes.</p>
+    </div>
+    <div class="pbtns"><a class="btn" href="http://lattes.cnpq.br/8241805048570055">Lista completa no Lattes</a></div>
+  </div>
+  <div class="fbar" id="fbar" hidden><span id="fname"></span><button class="cnt" id="fclear" type="button">Mostrar todas</button></div>
+  <div class="scroll"><table class="ptab">
+    <thead><tr><th>Periódico</th><th>Artigo</th><th>Qualis</th><th class="n">Fator de impacto</th><th class="n">CiteScore</th></tr></thead>
+    <tbody id="ptb"></tbody>
+  </table></div>
+  <p class="fonte">Indicadores: Qualis CAPES do quadriênio 2021-2024, Fator de Impacto do JCR 2025 e CiteScore do Scopus 2025, com o quartil na melhor categoria da revista. Traço indica que a revista não possui o indicador.</p>
+</div></section>
+
+<style>
+.team{background:var(--forest2)}
+.team .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;margin-top:28px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:22px;display:grid;grid-template-columns:96px minmax(0,1fr);gap:18px;align-items:start}
+.avatar{width:96px;height:96px;object-fit:cover;border-radius:50%;background:var(--forest);color:var(--sun);display:grid;place-items:center;font-weight:800;font-size:24px}
+.card p{color:var(--soft);font-size:15px;margin-top:6px}
+.card a{font-size:15px}
+.join{background:var(--forest);color:#eef5f0;border:0}
+.join .avatar{background:var(--sun);color:var(--forest)}
+.join p{color:#c9dbd1}
+.team .grid>.join:last-child:nth-child(odd){grid-column:1/-1}
+@media(max-width:760px){.team .grid{grid-template-columns:minmax(0,1fr)}}
+.colh{margin-top:36px}
+.colab{list-style:none;margin:14px 0 0;padding:0;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));column-gap:32px}
+.colab li{display:flex;flex-direction:column;gap:2px;padding:12px 0;border-bottom:1px solid var(--line)}
+.colab span{color:var(--soft);font-size:15px}
+.colab a{font-size:14px;font-weight:600}
+</style>
+<section class="band team" id="equipe"><div class="wrap">
+  <h2>Equipe</h2>
+  <p class="lead">Coordenação, estudantes e colaboradores do grupo.</p>
+  <div class="grid">
+    <article class="card">
+      <img class="avatar" src="img/luiz.jpg" alt="Foto do Prof. Luiz Cardoso em trabalho de campo" width="96" height="96">
+      <div>
+        <h3>Prof. Dr. Luiz Antonio Soares Cardoso</h3>
+        <p>Líder do grupo e professor EBTT do IFPA Campus Bragança, na área de Agrimensura. Geólogo pela UFPA, doutor em Agronomia pela UFRA e pós-doutor pelo INCT Nexus. Sua tese foi selecionada para representar o PGAGRO no Prêmio CAPES de Tese 2025. Atua como coorientador de doutorado no Programa de Pós-Graduação em Agronomia (PGAGRO) da UFRA. Integra os conselhos editoriais da Editora IFPA e da revista IMPACT Projects. Pesquisa dinâmica do carbono, sensoriamento remoto e geotecnologias aplicadas a florestas e agroecossistemas amazônicos.</p>
+        <p>luiz.cardoso@ifpa.edu.br</p>
+        <div class="perfis"><a href="http://lattes.cnpq.br/8241805048570055">Lattes</a> <a href="https://orcid.org/0000-0001-6868-7847">ORCID</a> <a href="https://scholar.google.com.br/citations?user=YAheB1kAAAAJ&amp;hl=pt-BR">Google Scholar</a> <a href="https://www.researchgate.net/profile/Luiz-Antonio-Cardoso-2">ResearchGate</a> <a href="https://www.scopus.com/authid/detail.uri?authorId=59316977800">Scopus</a> <a href="https://www.webofscience.com/wos/author/record/ADD-2815-2022">Web of Science</a></div>
+      </div>
+    </article>
+    <article class="card">
+      <div class="avatar" aria-hidden="true">JG</div>
+      <div>
+        <h3>Jeronimo Gaspar Netto</h3>
+        <p>Aluno bolsista de Iniciação Científica (PIBIC/CNPq/IFPA) do Curso Superior de Tecnologia em Agroecologia, IFPA Campus Bragança. Atua no projeto sobre produtividade primária líquida em floresta conservada e queimada.</p>
+        <div class="perfis"><a href="http://lattes.cnpq.br/8010768778425397">Lattes</a></div>
+      </div>
+    </article>
+    <article class="card">
+      <img class="avatar" src="img/joao-victor.jpg" alt="Foto de João Victor Araújo Rosa" width="96" height="96">
+      <div>
+        <h3>João Victor Araújo Rosa</h3>
+        <p>Aluno bolsista de Iniciação Científica (FAPESPA/IFPA) do Curso Superior de Tecnologia em Gestão Ambiental, IFPA Campus Bragança. Atua no projeto de estimativa da produtividade primária líquida no fragmento florestal do campus.</p>
+        <div class="perfis"><a href="http://lattes.cnpq.br/2333573683525492">Lattes</a></div>
+      </div>
+    </article>
+    <article class="card join">
+      <div class="avatar" aria-hidden="true">+</div>
+      <div>
+        <h3>Quer fazer parte?</h3>
+        <p>Recebemos estudantes do IFPA e de outras instituições, como bolsistas ou voluntários, interessados em geotecnologias, agroecossistemas e ecologia florestal, para iniciação científica, TCC, projetos de extensão e coorientação na pós-graduação.</p>
+        <p><a href="#contato" style="color:var(--sun)">Fale com a gente</a></p>
+      </div>
+    </article>
+  </div>
+  <h3 class="colh">Colaboradores e voluntários</h3>
+  <ul class="colab">
+    <li><b>Ana Clara de Sousa Pinheiro</b><span>Tecnologia em Agroecologia · Aluna voluntária</span></li>
+    <li><b>Gabriely dos Santos Reis</b><span>Licenciatura em Ciências Biológicas · Aluna voluntária</span></li>
+    <li><b>Gustavo Martinez Pimentel</b><span>Doutorando em Agronomia (PGAGRO/UFRA) · Coorientando</span></li>
+    <li><b>Helane Suzia Silva dos Santos</b><span>Professora EBTT, IFPA Campus Bragança · Colaboradora</span></li>
+    <li><b>Laina Costa de Carvalho</b><span>Doutoranda em Ciências Florestais (PPGCF/UFRA) · Colaboradora externa</span></li>
+    <li><b>Mariele Pereira de Sousa</b><span>Tecnologia em Agroecologia · Colaboradora egressa</span></li>
+    <li><b>Victor Luis de Lima Silva</b><span>Licenciatura em Geografia · Aluno voluntário</span></li>
+    <li><b>Vitória Silva de Sousa</b><span>Licenciatura em Ciências Biológicas · Aluna voluntária</span></li>
+    <li><b>Zaqueu do Nascimento Torres</b><span>Bacharelado em Biologia, UFRA Campus Capitão Poço · Colaborador externo</span></li>
+  </ul>
+</div></section>
+
+<style>
+.ext .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px 56px;align-items:start}
+.ext ul{margin:14px 0 0;padding-left:20px;color:var(--soft)}
+.ext li{margin-bottom:8px}
+.ms{display:grid;grid-template-columns:140px minmax(0,1fr);gap:18px;align-items:center;background:#fefdf9;color:#10201a;border:1px solid var(--line);border-radius:14px;padding:16px}
+.ms img{width:140px;height:140px;border-radius:10px}
+.ms p{color:#4a5d55;margin-top:6px;font-size:15px}
+@media(max-width:420px){.ms{grid-template-columns:96px minmax(0,1fr)}.ms img{width:96px;height:96px}}
+.partners{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.partners span{border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-weight:600;font-size:15px}
+@media(max-width:760px){.ext .grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band ext" id="extensao"><div class="wrap grid">
+  <div>
+    <h2>Extensão e ensino</h2>
+    <p class="lead">O grupo leva as geotecnologias para além da pesquisa, com projetos de extensão nas escolas e na comunidade e com atividades de ensino nos cursos do Campus Bragança.</p>
+    <ul>
+      <li>Mapeando Saberes (edições 2025 e 2026): minicursos, oficinas e palestras de geotecnologias, presenciais e online, abertos à comunidade</li>
+      <li>Oficinas sobre conservação florestal em escolas públicas de Bragança, ligadas ao projeto da FAPESPA</li>
+      <li>GeoMonitor (2026): monitoria em Geoprocessamento no Curso Técnico Integrado em Meio Ambiente</li>
+      <li>Disciplinas de Geoprocessamento, Sensoriamento Remoto, Topografia e Geologia nos cursos técnicos, superiores e de licenciatura do campus</li>
+      <li>Orientação de iniciação científica e TCC e coorientação na pós-graduação</li>
+    </ul>
+  </div>
+  <div>
+    <div class="ms">
+      <img src="img/mapeando-saberes.jpg" alt="Logotipo do projeto Mapeando Saberes" width="320" height="320">
+      <div><h3>Mapeando Saberes</h3><p>Projeto de extensão coordenado pelo grupo no IFPA Campus Bragança, com minicursos, oficinas e palestras de geotecnologias. Teve duas edições, ambas aprovadas em 1º lugar: Edital 03/2025 COEXT/Bragança e Edital PROEXTENSÃO 03/2026. Uma nova edição está em preparação.</p></div>
+    </div>
+    <h3 style="margin-top:28px">Instituições e redes parceiras</h3>
+    <div class="partners"><span>UFRA</span> <span>Museu Paraense Emílio Goeldi</span> <span>INCT Nexus</span> <span>Rede Amazônia Sustentável (RAS)</span> <span>Laboratório de Ambientes Florestais (LEAF/MPEG)</span> <span title="Centro Avançado em Pesquisas Socioecológicas para a Recuperação Ambiental da Amazônia">Centro Avançado CAPOEIRA (Embrapa)</span></div>
+  </div>
+</div></section>
+
+<style>
+.contact{background:var(--forest);color:#eef5f0}
+.contact .grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px 56px;align-items:start}
+.contact p{color:#c9dbd1}
+.clist{display:grid;gap:12px;margin-top:4px}
+.clist div{border-top:1px solid #2e5e4b;padding-top:12px}
+.clist small{display:block;color:#a9c4b5;font-size:14px}
+.clist a,.clist span{font-weight:600;color:#fff;overflow-wrap:anywhere}
+footer{background:#0a2a20;color:#a9c4b5;font-size:14px;padding:20px max(5vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media(max-width:760px){.contact .grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="contato"><div class="wrap grid">
+  <div>
+    <h2>Vamos conversar</h2>
+    <p style="margin-top:12px;max-width:52ch">Tem interesse em colaborar, desenvolver seu TCC ou pesquisa com o grupo ou participar dos cursos? Escreva para nós.</p>
+  </div>
+  <div class="clist">
+    <div><small>E-mail</small><a href="mailto:luiz.cardoso@ifpa.edu.br">luiz.cardoso@ifpa.edu.br</a></div>
+    <div><small>Endereço</small><span>IFPA Campus Bragança, Avenida dos Bragançanos, Vila Sinhá, Bragança, PA, CEP 68600-000</span></div>
+  </div>
+</div></section>
+<footer><div class="wrap"><span>Cardoso Lab Group · IFPA Campus Bragança</span> <span>Análise multiescala da paisagem amazônica</span></div></footer>
+
+<script>
+{
+// t: título; u: link da publicação; c: capa (data URI); fi e cs: Fator de impacto e CiteScore
+const pubs=[
+  {"y": 2025, "d": "2025-10-27", "di": "2026-03", "yc": 2026, "j": "Remote Sensing in Earth Systems Sciences", "e": "Springer Nature", "t": "Multispectral Evaluation of Orange Cultivation Under Gypsum Application in the Eastern Brazilian Amazon", "u": "https://doi.org/10.1007/s41976-025-00250-3", "q": "", "c": "img/capas/ress.jpg", "fi": "", "cs": "4.3", "qt": "Q2", "su": "https://www.scopus.com/sourceid/21101107953", "l": ["sr"]},
+  {"y": 2025, "d": "2025-10-25", "di": "2026-02", "yc": 2026, "j": "Journal of the Indian Society of Remote Sensing", "e": "Springer Nature", "t": "Textural Characterization of Sugarcane Areas with Mucuna Aterrima Infestation Using Remotely Piloted Aircraft in the Eastern Brazilian Amazon", "u": "https://doi.org/10.1007/s12524-025-02331-8", "q": "A2", "c": "img/capas/jisrs.jpg", "fi": "2.1", "cs": "4.4", "qt": "Q2", "su": "https://www.scopus.com/sourceid/26648", "l": ["sr", "fito"]},
+  {"y": 2026, "d": "2026-05", "di": "2026-05", "j": "Agricultural and Forest Meteorology", "e": "Elsevier", "t": "Dynamics of carbon, water, and energy fluxes in pasture and eucalyptus plantations in the Brazilian Cerrado", "u": "https://doi.org/10.1016/j.agrformet.2026.111152", "q": "A1", "c": "img/capas/agric-forest-meteorology.jpg", "fi": "6.6", "cs": "11.1", "qt": "Q1", "su": "https://www.scopus.com/sourceid/12067", "l": ["flo"]},
+  {"y": 2026, "d": "2026-04-24", "di": "2026-06", "j": "Journal of the Indian Society of Remote Sensing", "e": "Springer Nature", "t": "Utilization of Multispectral Imagery in Orange Trees Cultivated with Agricultural Gypsum Application in Eastern Amazon", "u": "https://doi.org/10.1007/s12524-026-02465-3", "q": "A2", "c": "img/capas/jisrs.jpg", "fi": "2.1", "cs": "4.4", "qt": "Q2", "su": "https://www.scopus.com/sourceid/26648", "l": ["sr"]},
+  {"y": 2026, "d": "2026-08-12", "di": "2026-08", "j": "Ecosphere", "e": "Wiley/ESA", "t": "The contribution of small trees to carbon stocks along a recovery gradient in the Amazonia", "u": "https://doi.org/10.1002/ecs2.70724", "q": "A2", "c": "img/capas/ecosphere.jpg", "fi": "3.0", "cs": "5.3", "qt": "Q1", "su": "https://www.scopus.com/sourceid/21100307458", "l": ["flo"]},
+  {"y": 2026, "d": "2026-09-17", "di": "2026-10", "j": "Biodiversity and Conservation", "e": "Springer Nature", "t": "Fire history alters ecosystem services provided by tree species across forest and savanna landscapes in the Xingu Indigenous Territory", "u": "https://doi.org/10.1007/s10531-026-03471-0", "q": "A2", "c": "img/capas/biodiversity-conservation.jpg", "fi": "3.7", "cs": "6.0", "qt": "Q1", "su": "https://www.scopus.com/sourceid/17242", "l": ["flo"]},
+  {"y": 2026, "d": "2026-10-08", "di": "2026-12", "j": "Applied Geomatics", "e": "Springer Nature", "t": "Seasonal compatibility of RGB and multispectral vegetation indices in Amazon Cacao", "u": "https://doi.org/10.1007/s12518-026-00815-x", "q": "A2", "c": "img/capas/applied-geomatics.jpg", "fi": "2.5", "cs": "6.2", "qt": "Q1", "su": "https://www.scopus.com/sourceid/19400158591", "l": ["sr"]},
+  {"y": 2024, "d": "2024-12-15", "di": "2025-01", "yc": 2025, "j": "International Journal of Agriculture and Biology", "e": "Friends Science Publishers", "t": "Climatic and Territorial Vulnerability in the Spatio-Temporal Occurrence of Citrus Black Spot in the Eastern Amazon", "u": "https://doi.org/10.17957/ijab/15.2273", "q": "A4", "c": "img/capas/ijab.jpg", "fi": "", "cs": "0.8", "qt": "Q4", "su": "https://www.scopus.com/sourceid/10900153321", "l": ["fito"]},
+  {"y": 2025, "d": "2025-03-18", "di": "2025-09", "j": "Iran Journal of Computer Science", "e": "Springer Nature", "t": "Use of machine learning algorithms in the context of sugarcane in Brazil: a review", "u": "https://doi.org/10.1007/s42044-025-00250-y", "q": "", "c": "img/capas/iran-jcs.jpg", "fi": "", "cs": "4.0", "qt": "Q2", "su": "https://www.scopus.com/sourceid/21101256227", "l": ["sr"]},
+  {"y": 2025, "d": "2025-05-16", "di": "2025-05", "j": "Experimental and Applied Acarology", "e": "Springer Nature", "t": "Sequential sampling of the citrus leprosis mite in different cultivation systems in the Eastern Amazon", "u": "https://doi.org/10.1007/s10493-025-01024-8", "q": "A2", "c": "img/capas/exp-appl-acarology.jpg", "fi": "2.2", "cs": "3.3", "qt": "Q2", "su": "https://www.scopus.com/sourceid/21504", "l": ["fito"]},
+  {"y": 2023, "d": "2023-09-26", "di": "2025-01", "yc": 2025, "j": "Environment, Development and Sustainability", "e": "Springer Nature", "t": "Use of Geostatistics in the sugarcane context in Brazil: a review", "u": "https://doi.org/10.1007/s10668-023-03927-1", "q": "A1", "c": "img/capas/env-dev-sustainability.jpg", "fi": "4.9", "cs": "11.6", "qt": "Q1", "su": "https://www.scopus.com/sourceid/20902", "l": ["fito"]},
+  {"y": 2024, "d": "2024-09-12", "di": "2025-09", "yc": 2025, "j": "Agricultural Research", "e": "Springer Nature", "t": "Application of Vegetation Indices to Determine the Reproductive Development of Açaí in the Eastern Amazon", "u": "https://doi.org/10.1007/s40003-024-00781-z", "q": "A3", "c": "img/capas/agricultural-research.jpg", "fi": "1.5", "cs": "3.4", "qt": "Q2", "su": "https://www.scopus.com/sourceid/21100469366", "l": ["sr"]},
+  {"y": 2024, "d": "2024-08", "di": "2024-08", "j": "Bulgarian Journal of Agricultural Science", "e": "Agricultural Academy", "t": "Planted Area, Productivity and Sugarcane Production in the Eastern Brazilian Amazon", "u": "https://agrojournal.org/30/04-18.html", "q": "B2", "c": "img/capas/bulgarian-jas.jpg", "fi": "0.4", "cs": "0.9", "qt": "Q3", "su": "https://www.scopus.com/sourceid/19400157213", "l": []},
+  {"y": 2024, "d": "2024-03-01", "di": "2024-06", "j": "International Journal of Environmental Science and Technology", "e": "Springer Nature", "t": "Use of a UAV for statistical-spectral analysis of vegetation indices in sugarcane plants in the Eastern Amazon", "u": "https://doi.org/10.1007/s13762-024-05477-z", "q": "A2", "c": "img/capas/ijest.jpg", "fi": "3.4", "cs": "8.2", "qt": "Q1", "su": "https://www.scopus.com/sourceid/4000148503", "l": ["sr"]},
+  {"y": 2024, "d": "2024-12", "di": "2024-12", "j": "Computers and Electronics in Agriculture", "e": "Elsevier", "t": "Spatial interpolators for Delineating management zones to mitigate Mucuna pruriens in sugarcane plantations in the Eastern Amazon", "u": "https://doi.org/10.1016/j.compag.2024.109615", "q": "A1", "c": "img/capas/comp-electronics-agric.jpg", "fi": "10.3", "cs": "17.3", "qt": "Q1", "su": "https://www.scopus.com/sourceid/30441", "l": ["fito"]},
+  {"y": 2023, "d": "2023-04-13", "di": "2023", "j": "International Journal of Agriculture and Biology", "e": "Friends Science Publishers", "t": "Spatial Distribution of Citrus Leprosis Associated with its Vector and Abiotic Factors in Different Cropping Systems", "u": "https://doi.org/10.17957/ijab/15.2040", "q": "A4", "c": "img/capas/ijab.jpg", "fi": "", "cs": "0.8", "qt": "Q4", "su": "https://www.scopus.com/sourceid/10900153321", "l": ["fito"]},
+  {"y": 2022, "d": "2022-04-27", "di": "2022-12", "j": "Sugar Tech", "e": "Springer Nature", "t": "Use of Unmanned Aerial Vehicle in Sugarcane Cultivation in Brazil: A Review", "u": "https://doi.org/10.1007/s12355-022-01149-9", "q": "A3", "c": "img/capas/sugar-tech.jpg", "fi": "1.9", "cs": "5.0", "qt": "Q1", "su": "https://www.scopus.com/sourceid/60896", "l": ["sr"]}
+];
+const br=v=>String(v).replace(".",",");
+const cs=p=>{if(!p.cs)return "–";const t=esc(br(p.cs))+(p.qt?" · "+esc(p.qt):"");return p.su?`<a href="${esc(p.su)}" title="Ver no Scopus">${t}</a>`:t};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ini=j=>j.split(/\s+/).filter(w=>/^[A-Z]/.test(w)).map(w=>w[0]).join("").slice(0,4);
+const desde=new Date().getFullYear()-5;
+document.getElementById("desde").textContent=desde;
+const row=p=>{
+  const cov=p.c?`<div class="cover"><img src="${esc(p.c)}" alt="Capa de ${esc(p.j)}"></div>`:`<div class="cover" aria-hidden="true">${esc(ini(p.j))}</div>`;
+  const name=p.t||"Título a confirmar";
+  const t=p.u?`<a href="${esc(p.u)}">${esc(name)}</a>`:esc(name);
+  return `<tr><td>${cov}</td><td class="ttl">${t}<small>${esc(p.j)}</small><small>${p.e?esc(p.e)+" · ":""}${esc(p.yc||p.y)}</small></td><td>${p.q?`<span class="q ${esc(p.q)}">${esc(p.q)}</span>`:"–"}</td><td class="n" data-l="Fator de impacto">${p.fi?esc(br(p.fi)):"–"}</td><td class="n" data-l="CiteScore">${cs(p)}</td></tr>`};
+const nomes={sr:"Sensoriamento remoto em agroecossistemas",fito:"Geoestatística e fitossanidade",flo:"Carbono e dinâmica florestal"};
+const ano=p=>p.yc||p.y;
+const recentes=pubs.filter(p=>ano(p)>=desde).sort((a,b)=>ano(b)-ano(a)||(b.di||"").localeCompare(a.di||"")||(b.d||"").localeCompare(a.d||""));
+document.getElementById("nidx").textContent=recentes.length;
+document.getElementById("anos").textContent=new Date().getFullYear()-2017;
+document.getElementById("desde2").textContent=desde;
+const render=f=>{
+  const lista=f?recentes.filter(p=>(p.l||[]).includes(f)):recentes;
+  document.getElementById("ptb").innerHTML=lista.map(row).join("");
+  const bar=document.getElementById("fbar");
+  bar.hidden=!f;
+  if(f)document.getElementById("fname").textContent=lista.length+" artigos em "+nomes[f];
+};
+for(const btn of document.querySelectorAll(".cnt[data-f]")){
+  const n=recentes.filter(p=>(p.l||[]).includes(btn.dataset.f)).length;
+  btn.textContent=n+(n===1?" artigo":" artigos");
+  btn.addEventListener("click",()=>{render(btn.dataset.f);document.getElementById("publicacoes").scrollIntoView({behavior:"smooth"})});
+}
+document.getElementById("fclear").addEventListener("click",()=>render(""));
+render("");
+
+const s=document.getElementById("scene");
+const draw=()=>{
+  const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
+  let seed=11;const r=()=>(seed=seed*16807%2147483647)/2147483647;
+  const small=W<560,g=H*0.6,fx=W*(small?0.58:0.63),rb=H*0.88;
+  let o=`<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d3528"/><stop offset="1" stop-color="#2f7a5a"/></linearGradient>
+  <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#f2c230" stop-opacity=".35"/><stop offset="1" stop-color="#f2c230" stop-opacity="0"/></radialGradient>
+  <linearGradient id="rv" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9a6230"/><stop offset="1" stop-color="#c98a4a"/></linearGradient>
+  <linearGradient id="soil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a5532"/><stop offset="1" stop-color="#5d3f24"/></linearGradient></defs>`;
+  o+=`<rect width="${W}" height="${H}" fill="url(#sky)"/>`;
+  o+=`<circle cx="${W*0.9}" cy="${H*0.18}" r="${Math.min(W,H)*0.45}" fill="url(#sun)"/>`;
+  o+=`<path d="M${-W*0.1} ${H*0.32}Q${W*0.5} ${-H*0.12} ${W*1.1} ${H*0.3}" fill="none" stroke="#cfe6da" stroke-opacity=".18" stroke-width="1.5" stroke-dasharray="2 7"/>`;
+  const sx=W*(small?0.2:0.18),sy=H*0.17,dx=W*(small?0.8:0.8),dy=H*0.3,px=W*(small?0.3:0.38);
+  o+=`<path d="M${sx} ${sy+16}L${W*0.01} ${g+6}L${W*(small?0.56:0.6)} ${g+6}Z" fill="#f2c230" opacity=".1"/>`;
+  o+=`<path d="M${dx} ${dy+12}L${dx-W*(small?0.12:0.08)} ${g+22}L${dx+W*(small?0.12:0.08)} ${g+22}Z" fill="#f2c230" opacity=".2"/>`;
+  // soil of the field
+  o+=`<path d="M${fx-30} ${g+10}C${fx+10} ${g+4} ${fx+40} ${g} ${W} ${g-4}L${W} ${rb}L${fx+60} ${rb}C${fx+20} ${rb-20} ${fx+10} ${g+(rb-g)*0.5} ${fx-30} ${g+10}Z" fill="url(#soil)"/>`;
+  for(let k=0;k<7;k++){const y=g+12+k*((rb-g-20)/7),rad=3+k*0.9;let row="";for(let x=fx+6+(k%2)*6;x<W+8;x+=rad*3.2){row+=`<circle cx="${x.toFixed(1)}" cy="${(y-(x-fx)*0.012).toFixed(1)}" r="${rad.toFixed(1)}"/>`}o+=`<g fill="${k%2?"#7fbf5a":"#6aad4c"}">${row}</g>`}
+  // forest: back band, then trees
+  o+=`<path d="M0 ${rb}L0 ${g-10}Q${fx*0.5} ${g-30} ${fx-20} ${g-2}C${fx-40} ${g+(rb-g)*0.5} ${fx-10} ${rb-10} ${fx+40} ${rb}Z" fill="#163f30"/>`;
+  const tree=(x,base,sz,c1,c2,c3)=>{let t=`<rect x="${x-sz*0.07}" y="${base-sz*0.9}" width="${sz*0.14}" height="${sz*0.9}" fill="#4a3424"/>`;const cy=base-sz*1.05;t+=`<g fill="${c1}"><circle cx="${x-sz*0.38}" cy="${cy+sz*0.1}" r="${sz*0.38}"/><circle cx="${x+sz*0.38}" cy="${cy+sz*0.12}" r="${sz*0.36}"/><circle cx="${x}" cy="${cy-sz*0.18}" r="${sz*0.46}"/></g>`;t+=`<circle cx="${x-sz*0.12}" cy="${cy-sz*0.28}" r="${sz*0.22}" fill="${c2}"/><circle cx="${x+sz*0.3}" cy="${cy}" r="${sz*0.14}" fill="${c3}" opacity=".7"/>`;return t};
+  const layers=[[g+12,0.6,"#1f5a42","#2b6e50","#3f8f63"],[g+(rb-g)*0.5,0.85,"#2b6e50","#3f8f63","#6fbf8a"],[rb-4,1.05,"#357f5c","#4f9e6e","#8fd3ae"]];
+  const base=Math.max(26,Math.min(W,H)*0.11);
+  for(const [y,f,c1,c2,c3] of layers){let x=-10;while(x<fx-base*0.3){const sz=base*f*(0.75+r()*0.5);o+=tree(x,y+r()*8,sz,c1,c2,c3);x+=sz*(0.9+r()*0.5)}}
+  const em=small?[0.12]:[0.1,0.47];for(const e of em)o+=tree(W*e,g+(rb-g)*0.62,base*1.7,"#2b6e50","#3f8f63","#8fd3ae");
+  const iso=small?[[0.05,0.55],[0.1,0.9]]:[[0.02,0.45],[0.05,0.8],[0.09,0.6],[0.14,0.95]];
+  for(const [dxf,dyf] of iso)o+=tree(fx+W*dxf,g+(rb-g)*dyf,base*0.75*(0.85+r()*0.3),"#2b6e50","#3f8f63","#8fd3ae");
+  // river
+  o+=`<path d="M0 ${H*0.9}C${W*0.25} ${H*0.85} ${W*0.5} ${H*0.95} ${W} ${H*0.89}L${W} ${H}L0 ${H}Z" fill="url(#rv)"/>`;
+  o+=`<path d="M0 ${H*0.935}C${W*0.3} ${H*0.89} ${W*0.55} ${H*0.98} ${W} ${H*0.925}" stroke="#e0b07a" stroke-width="2" fill="none" opacity=".6"/>`;
+  // satellite
+  const k=small?0.8:1.15;
+  o+=`<g transform="translate(${sx} ${sy}) scale(${k})"><g fill="#3d6fb0" stroke="#cfe6da" stroke-width="1"><rect x="-52" y="-9" width="34" height="18"/><rect x="18" y="-9" width="34" height="18"/></g><path d="M-41 -9V9M-30 -9V9M29 -9V9M40 -9V9" stroke="#cfe6da" stroke-width="1"/><rect x="-18" y="-1.5" width="36" height="3" fill="#cfe6da"/><rect x="-11" y="-15" width="22" height="30" rx="3" fill="#f4f8f5"/><rect x="-11" y="-15" width="8" height="30" rx="3" fill="#d5e2db"/><circle cx="0" cy="18" r="4" fill="#f2c230"/></g>`;
+  // drone
+  o+=`<g transform="translate(${dx} ${dy}) scale(${k})"><path d="M-26 -8L-8 0M26 -8L8 0" stroke="#f4f8f5" stroke-width="3"/><g fill="#f2c230"><ellipse cx="-27" cy="-10" rx="14" ry="2.5"/><ellipse cx="27" cy="-10" rx="14" ry="2.5"/></g><rect x="-11" y="-5" width="22" height="10" rx="4" fill="#f4f8f5"/><circle cx="0" cy="8" r="3.5" fill="#10201a" stroke="#f4f8f5" stroke-width="1.5"/></g>`;
+  // plot
+  const pw=Math.max(56,W*0.08),py=g+(rb-g)*0.3;
+  o+=`<rect x="${px-pw/2}" y="${py}" width="${pw}" height="${pw*0.75}" fill="none" stroke="#f2c230" stroke-width="2.5" stroke-dasharray="7 5"/>`;
+  o+=`<text x="${sx+56*k+8}" y="${sy+5}">Satélite</text>`;
+  o+=`<text x="${dx-(small?0:0)}" y="${dy-24}" text-anchor="middle">${small?"Drone":"Drone (VANT)"}</text>`;
+  o+=`<text x="${px}" y="${py-10}" text-anchor="middle">${small?"Parcela":"Parcela de campo"}</text>`;
+  s.innerHTML=o;
+};
+const ro=new ResizeObserver(draw);ro.observe(s);draw();
+}
+</script>
+</body>
+</html>
