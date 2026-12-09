@@ -48,6 +48,7 @@ nav ul a:hover,nav ul a:focus-visible{opacity:1;text-decoration:underline;text-d
     <li><a href="#sobre">Sobre</a></li>
     <li><a href="#pesquisa">Pesquisa</a></li>
     <li><a href="#projetos">Projetos</a></li>
+    <li><a href="#campo">Em campo</a></li>
     <li><a href="#publicacoes">Publicações</a></li>
     <li><a href="#equipe">Equipe</a></li>
     <li><a href="#extensao">Extensão</a></li>
@@ -211,6 +212,19 @@ nav ul a:hover,nav ul a:focus-visible{opacity:1;text-decoration:underline;text-d
 .pubs .head{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:end;justify-content:space-between}
 @media(max-width:700px){.ptab thead{display:none}.ptab tr{display:grid;grid-template-columns:84px minmax(0,1fr);gap:4px 14px;padding:14px 0;border-bottom:1px solid var(--line)}.ptab td{border:0;padding:0}.ptab td:first-child{grid-row:span 4}.ptab td.n{text-align:left;font-size:14px}.ptab td.n::before{content:attr(data-l) ": ";color:var(--soft)}}
 </style>
+<style>
+.campo{background:var(--forest2)}
+.galeria{display:flex;flex-wrap:wrap;gap:14px;margin-top:22px}
+.galeria figure{margin:0;min-width:0}
+.galeria img{width:100%;height:auto;display:block;border-radius:12px}
+.galeria figcaption{font-size:14px;color:var(--soft);margin-top:8px}
+@media(max-width:560px){.galeria figure{flex:1 1 100%!important}}
+</style>
+<section class="band campo" id="campo"><div class="wrap">
+  <h2>Em campo e em eventos</h2>
+  <p class="lead">Nosso trabalho é multiescala: das parcelas em campo aos dados e produtos de sensoriamento remoto obtidos por drones e satélites, estudamos florestas e agroecossistemas com a participação dos estudantes. Os resultados seguem para congressos e revistas científicas e voltam para a comunidade em cursos e oficinas.</p>
+  <div class="galeria"><figure style="flex:1.333 1 400px"><img src="img/campo/parcela.jpg" alt="Prof. Luiz Cardoso explicando a marcação das árvores na parcela permanente" width="1200" height="900" loading="lazy"><figcaption>Marcação das árvores na parcela permanente, IFPA Campus Bragança, agosto de 2026</figcaption></figure><figure style="flex:0.750 1 225px"><img src="img/campo/serapilheira.jpg" alt="Equipe segurando sacos de amostras ao lado de um coletor de serapilheira" width="900" height="1200" loading="lazy"><figcaption>Coleta de serapilheira nos coletores da parcela P01, agosto de 2026</figcaption></figure><figure style="flex:0.750 1 225px"><img src="img/campo/drone.jpg" alt="Drone DJI Mini 5 Pro na mão, dentro da floresta" width="900" height="1200" loading="lazy"><figcaption>Drone usado no levantamento aéreo das áreas de estudo, agosto de 2026</figcaption></figure><figure style="flex:1.900 1 570px"><img src="img/campo/erbot-2026.jpg" alt="Prof. Luiz Cardoso apresentando a palestra Árvores jovens importam" width="1400" height="735" loading="lazy"><figcaption>Apresentação no 4º Encontro Regional de Botânicos (ERBOT Norte), UFPA, abril de 2026</figcaption></figure><figure style="flex:0.750 1 225px"><img src="img/campo/cnbot-2025.jpg" alt="Prof. Luiz Cardoso ao lado do pôster sobre carbono em árvores jovens" width="900" height="1200" loading="lazy"><figcaption>Apresentação de pôster no 75º Congresso Nacional de Botânica, Parnaíba (PI), agosto de 2025</figcaption></figure><figure style="flex:0.750 1 225px"><img src="img/campo/minicurso-2025.jpg" alt="Estudante apresentando a aula Conceitos Básicos de Cartografia" width="720" height="960" loading="lazy"><figcaption>Minicurso de Conceitos Básicos de Cartografia, projeto Mapeando Saberes, agosto de 2025</figcaption></figure></div>
+</div></section>
 <section class="band pubs" id="publicacoes"><div class="wrap">
   <div class="head">
     <div>
@@ -306,7 +320,7 @@ nav ul a:hover,nav ul a:focus-visible{opacity:1;text-decoration:underline;text-d
 .ms p{color:#4a5d55;margin-top:6px;font-size:15px}
 @media(max-width:420px){.ms{grid-template-columns:96px minmax(0,1fr)}.ms img{width:96px;height:96px}}
 .plogos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
-.pl{margin:0;border:1px solid var(--line);border-radius:12px;padding:14px 10px 10px;background:#fff;text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px}
+.pl{margin:0;color:#10201a;border:1px solid var(--line);border-radius:12px;padding:14px 10px 10px;background:#fff;text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px}
 .pl img{height:64px;width:100%;object-fit:contain;filter:grayscale(1);opacity:.7;transition:filter .25s,opacity .25s}
 .pl:hover img,.pl:focus-within img{filter:none;opacity:1}
 @media(hover:none){.pl img{filter:none;opacity:1}}
