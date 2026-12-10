@@ -48,7 +48,7 @@ nav ul a:hover,nav ul a:focus-visible{opacity:1;text-decoration:underline;text-d
     <li><a href="#sobre">Sobre</a></li>
     <li><a href="#pesquisa">Pesquisa</a></li>
     <li><a href="#projetos">Projetos</a></li>
-    <li><a href="#campo">Em campo</a></li>
+    <li><a href="#campo">Galeria</a></li>
     <li><a href="#publicacoes">Publicações</a></li>
     <li><a href="#equipe">Equipe</a></li>
     <li><a href="#extensao">Extensão</a></li>
@@ -214,6 +214,7 @@ nav ul a:hover,nav ul a:focus-visible{opacity:1;text-decoration:underline;text-d
 </style>
 <style>
 .campo{background:var(--forest2)}
+.vid{margin:22px 0 0}.vid video{width:100%;height:auto;display:block;border-radius:12px;background:#0f3d2e}.vid figcaption{font-size:14px;color:var(--soft);margin-top:8px}
 .galeria{display:flex;flex-wrap:wrap;gap:14px;margin-top:22px}
 .galeria figure{margin:0;min-width:0}
 .galeria img{width:100%;height:auto;display:block;border-radius:12px}
@@ -221,9 +222,9 @@ nav ul a:hover,nav ul a:focus-visible{opacity:1;text-decoration:underline;text-d
 @media(max-width:560px){.galeria figure{flex:1 1 100%!important}}
 </style>
 <section class="band campo" id="campo"><div class="wrap">
-  <h2>Em campo e em eventos</h2>
+  <h2>Galeria: em campo e em eventos</h2>
   <p class="lead">Nosso trabalho é multiescala: das parcelas em campo aos dados e produtos de sensoriamento remoto obtidos por drones e satélites, estudamos florestas e agroecossistemas com a participação dos estudantes. Os resultados seguem para congressos e revistas científicas e voltam para a comunidade em cursos e oficinas.</p>
-  <div class="galeria"><figure style="flex:1.333 1 400px"><img src="img/campo/parcela.jpg" alt="Prof. Luiz Cardoso explicando a marcação das árvores na parcela permanente" width="1200" height="900" loading="lazy"><figcaption>Marcação das árvores na parcela permanente, IFPA Campus Bragança, agosto de 2026</figcaption></figure><figure style="flex:0.750 1 225px"><img src="img/campo/serapilheira.jpg" alt="Equipe segurando sacos de amostras ao lado de um coletor de serapilheira" width="900" height="1200" loading="lazy"><figcaption>Coleta de serapilheira nos coletores da parcela P01, agosto de 2026</figcaption></figure><figure style="flex:0.750 1 225px"><img src="img/campo/drone.jpg" alt="Drone DJI Mini 5 Pro na mão, dentro da floresta" width="900" height="1200" loading="lazy"><figcaption>Drone usado no levantamento aéreo das áreas de estudo, agosto de 2026</figcaption></figure><figure style="flex:1.900 1 570px"><img src="img/campo/erbot-2026.jpg" alt="Prof. Luiz Cardoso apresentando a palestra Árvores jovens importam" width="1400" height="735" loading="lazy"><figcaption>Apresentação no 4º Encontro Regional de Botânicos (ERBOT Norte), UFPA, abril de 2026</figcaption></figure><figure style="flex:0.750 1 225px"><img src="img/campo/cnbot-2025.jpg" alt="Prof. Luiz Cardoso ao lado do pôster sobre carbono em árvores jovens" width="900" height="1200" loading="lazy"><figcaption>Apresentação de pôster no 75º Congresso Nacional de Botânica, Parnaíba (PI), agosto de 2025</figcaption></figure><figure style="flex:0.750 1 225px"><img src="img/campo/minicurso-2025.jpg" alt="Estudante apresentando a aula Conceitos Básicos de Cartografia" width="720" height="960" loading="lazy"><figcaption>Minicurso de Conceitos Básicos de Cartografia, projeto Mapeando Saberes, agosto de 2025</figcaption></figure></div>
+  <figure class="vid"><video src="video/lancamento.mp4" poster="img/campo/video-poster.jpg" autoplay muted loop playsinline controls preload="metadata" width="960" height="540"></video><figcaption>Do sub-bosque ao dossel: a análise multiescala em um voo de drone, IFPA, Bragança (PA), agosto de 2026</figcaption></figure><div class="galeria"><figure style="flex:1.333 1 400px"><img src="img/campo/parcela.jpg" alt="Prof. Luiz Cardoso explicando a marcação das árvores na parcela permanente" width="1200" height="900" loading="lazy"><figcaption>Marcação das árvores na parcela permanente, IFPA, Bragança (PA), agosto de 2026</figcaption></figure><figure style="flex:0.750 1 225px"><img src="img/campo/serapilheira.jpg" alt="Equipe segurando sacos de amostras ao lado de um coletor de serapilheira" width="900" height="1200" loading="lazy"><figcaption>Coleta de serapilheira nos coletores da parcela P01, IFPA, Bragança (PA), agosto de 2026</figcaption></figure><figure style="flex:0.750 1 225px"><img src="img/campo/minicurso-2025.jpg" alt="Estudante apresentando a aula Conceitos Básicos de Cartografia" width="720" height="960" loading="lazy"><figcaption>Minicurso de Conceitos Básicos de Cartografia, projeto Mapeando Saberes, IFPA, Bragança (PA), agosto de 2025</figcaption></figure><figure style="flex:1.900 1 570px"><img src="img/campo/erbot-2026.jpg" alt="Prof. Luiz Cardoso apresentando a palestra Árvores jovens importam" width="1400" height="735" loading="lazy"><figcaption>Apresentação no 4º Encontro Regional de Botânicos (ERBOT Norte), UFPA, Belém (PA), abril de 2026</figcaption></figure><figure style="flex:0.750 1 225px"><img src="img/campo/cnbot-2025.jpg" alt="Prof. Luiz Cardoso ao lado do pôster sobre carbono em árvores jovens" width="900" height="1200" loading="lazy"><figcaption>Apresentação de pôster no 75º Congresso Nacional de Botânica, UFDPar, Parnaíba (PI), agosto de 2025</figcaption></figure></div>
 </div></section>
 <section class="band pubs" id="publicacoes"><div class="wrap">
   <div class="head">
@@ -367,10 +368,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 <section class="band contact" id="contato"><div class="wrap grid">
   <div>
     <h2>Vamos conversar</h2>
-    <p style="margin-top:12px;max-width:52ch">Tem interesse em colaborar, desenvolver seu TCC ou pesquisa com o grupo ou participar dos cursos? Escreva para nós.</p>
+    <p style="margin-top:12px;max-width:52ch">Tem interesse em colaborar, desenvolver seu TCC ou pesquisa com o grupo ou participar dos cursos? Escreva para nós e acompanhe o grupo no Instagram.</p>
   </div>
   <div class="clist">
     <div><small>E-mail</small><a href="mailto:luiz.cardoso@ifpa.edu.br">luiz.cardoso@ifpa.edu.br</a></div>
+    <div><small>Instagram</small><a href="https://www.instagram.com/cardosolabgroup/" target="_blank" rel="noopener">@cardosolabgroup</a></div>
     <div><small>Endereço</small><span>IFPA Campus Bragança, Avenida dos Bragançanos, Vila Sinhá, Bragança, PA, CEP 68600-000</span></div>
   </div>
 </div></section>
