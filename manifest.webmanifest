@@ -1,0 +1,25 @@
+{
+ "name": "Cardoso Lab Group",
+ "short_name": "Cardoso Lab",
+ "description": "Análise multiescala da paisagem amazônica. Grupo de pesquisa do IFPA Campus Bragança.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#FBFBF8",
+ "theme_color": "#0f3d2e",
+ "lang": "pt-BR",
+ "icons": [
+  {
+   "src": "img/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "img/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
